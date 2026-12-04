@@ -9,7 +9,7 @@ scalable: false
 
 options:
 - version: '2'
-  tag: stable-11509-1
+  tag: stable-11509-2
   default: true
 
 labels:
